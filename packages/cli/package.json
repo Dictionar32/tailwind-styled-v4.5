@@ -1,0 +1,30 @@
+{
+  "name": "create-tailwind-styled",
+  "version": "4.2.0",
+  "description": "CLI scaffolding tool — npx create-tailwind-styled",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "create-tailwind-styled": "./dist/createApp.js",
+    "tailwind-styled": "./dist/index.js",
+    "tw": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/createApp.ts src/index.ts src/analyze.ts src/stats.ts src/extract.ts src/init.ts src/scan.ts src/migrate.ts src/migrateWizard.ts --format esm --dts --out-dir dist --clean",
+    "dev": "tsup src/createApp.ts src/index.ts src/analyze.ts src/stats.ts src/extract.ts src/init.ts src/scan.ts src/migrate.ts src/migrateWizard.ts --format esm --dts --out-dir dist --watch"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8",
+    "typescript": "^5",
+    "@types/node": "^20"
+  },
+  "dependencies": {
+    "@tailwind-styled/scanner": "*"
+  }
+}

@@ -1,0 +1,66 @@
+name: Release Candidate Gate
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release (e.g. 4.2.0)"
+        required: false
+        default: "4.2.0"
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build all packages (stage 1)
+        run: npm run build:stage1
+
+      - name: Build all packages (stage 2)
+        run: npm run build:stage2
+
+      - name: Run core tests
+        run: npm run test -w packages/core
+
+      - name: Run engine tests
+        run: npm run test -w packages/engine
+
+      - name: Run plugin-registry tests
+        run: npm run test -w packages/plugin-registry
+
+      - name: Run Sprint 1+2 unit tests
+        run: |
+          node --test packages/scanner/test/parse-v46.test.mjs
+          node --test packages/compiler/test/shake-v47.test.mjs
+          node --test packages/testing/test/testing-utils.test.mjs
+
+      - name: Run smoke tests (core + Sprint 1+2)
+        run: node scripts/smoke/index.mjs
+        env:
+          SMOKE_VERBOSE: "1"
+
+      - name: Run final validation
+        run: npm run validate:final
+
+      - name: Create health summary
+        run: npm run health:summary
+
+      - name: Run Sprint 2 benchmark (100 files)
+        run: node scripts/benchmark/sprint2-bench.mjs --files=100
+
+      - name: Upload validation artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-candidate-${{ github.event.inputs.version }}-validation
+          path: |
+            artifacts/*.json
+            docs/benchmark/sprint2-results.json

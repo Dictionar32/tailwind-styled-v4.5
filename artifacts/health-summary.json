@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-03-14T15:27:40.505Z",
+  "status": "PASS",
+  "totals": {
+    "passed": 9,
+    "failed": 0
+  },
+  "parserBenchmark": {
+    "count": 5000,
+    "js": {
+      "label": "js",
+      "ms": 64.27
+    },
+    "native": null,
+    "speedup": null
+  },
+  "recommendation": "Release candidate gate passed. Safe to continue."
+}

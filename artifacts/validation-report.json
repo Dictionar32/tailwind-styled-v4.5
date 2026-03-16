@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-03-14T15:27:40.126Z",
+  "checks": {
+    "coreTest": {
+      "ok": true,
+      "outputPreview": "> tailwind-styled-v4@4.0.0 test\n> npm run build && node --test test/*.test.mjs\n\n\n> tailwind-styled-v4@4.0.0 build\n> tsup\n\nCLI Building entry: {\"index\":\"src/index.ts\",\"next\":\"../next/src/index.ts\",\"turbopackLoader\":\"../next/src/turbopackLoader.ts\",\"webpackLoader\":\"../next/src/webpackLoader.ts\",\"vite\":\"../vite/src/plugin.ts\",\"compiler\":\"../compiler/src/index.ts\",\"preset\":\"../preset/src/defaultPreset.ts\",\"plugins\":\"../plugin/src/index.ts\",\"devtools\":\"../devtools/src/index.tsx\",\"animate\":\"../animate/src/index.ts\",\"theme\":\"../theme/src/index.ts\",\"css\":\"../runtime-css/src/CssInjector.tsx\"}\nCLI Using"
+    },
+    "buildCompiler": {
+      "ok": true,
+      "outputPreview": "> @tailwind-styled/compiler@2.0.0 build\n> tsup src/index.ts --format cjs,esm --dts --out-dir dist --clean\n\nCLI Building entry: src/index.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2017\nCLI Cleaning output folder\nCJS Build start\nESM Build start\nESM dist/index.js 124.67 KB\nESM ⚡️ Build success in 246ms\nCJS dist/index.cjs 128.97 KB\nCJS ⚡️ Build success in 272ms\nDTS Build start\nDTS ⚡️ Build success in 2777ms\nDTS dist/index.d.cts 25.71 KB\nDTS dist/index.d.ts  25.71 KB"
+    },
+    "buildScanner": {
+      "ok": true,
+      "outputPreview": "> @tailwind-styled/scanner@2.0.0 build\n> tsup src/index.ts --format cjs,esm --dts --out-dir dist --clean --external typescript\n\nCLI Building entry: src/index.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2017\nCLI Cleaning output folder\nCJS Build start\nESM Build start\nESM dist/index.js 7.82 KB\nESM ⚡️ Build success in 94ms\nCJS dist/index.cjs 10.61 KB\nCJS ⚡️ Build success in 94ms\nDTS Build start\nDTS ⚡️ Build success in 2905ms\nDTS dist/index.d.cts 907.00 B\nDTS dist/index.d.ts  907.00 B"
+    },
+    "buildEngine": {
+      "ok": true,
+      "outputPreview": "> @tailwind-styled/engine@2.0.0 build\n> tsup src/index.ts --format cjs,esm --dts --out-dir dist --clean\n\nCLI Building entry: src/index.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2017\nCLI Cleaning output folder\nCJS Build start\nESM Build start\nESM dist/index.js 4.71 KB\nESM ⚡️ Build success in 114ms\nCJS dist/index.cjs 6.78 KB\nCJS ⚡️ Build success in 114ms\nDTS Build start\nDTS ⚡️ Build success in 2280ms\nDTS dist/index.d.cts 1.36 KB\nDTS dist/index.d.ts  1.36 KB"
+    },
+    "buildVite": {
+      "ok": true,
+      "outputPreview": "> @tailwind-styled/vite@2.0.0 build\n> tsup\n\nCLI Building entry: {\"plugin\":\"src/plugin.ts\"}\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Using tsup config: /workspace/tailwind-styled-v4.2/packages/vite/tsup.config.ts\nCLI Target: es2017\nCLI Cleaning output folder\nCJS Build start\nESM Build start\nCJS dist/plugin.cjs 5.96 KB\nCJS ⚡️ Build success in 47ms\nESM dist/plugin.js 4.24 KB\nESM ⚡️ Build success in 57ms\nDTS Build start\nDTS ⚡️ Build success in 2100ms\nDTS dist/plugin.d.cts 846.00 B\nDTS dist/plugin.d.ts  846.00 B"
+    },
+    "buildCli": {
+      "ok": true,
+      "outputPreview": "> create-tailwind-styled@2.0.0 build\n> tsup src/createApp.ts src/index.ts src/analyze.ts src/stats.ts src/extract.ts src/init.ts src/scan.ts src/migrate.ts src/migrateWizard.ts --format esm --dts --out-dir dist --clean\n\nCLI Building entry: src/analyze.ts, src/createApp.ts, src/extract.ts, src/index.ts, src/init.ts, src/migrate.ts, src/migrateWizard.ts, src/scan.ts, src/stats.ts\nCLI Using tsconfig: tsconfig.json\nCLI tsup v8.5.1\nCLI Target: es2017\nCLI Cleaning output folder\nESM Build start\nESM dist/stats.js          231.00 B\nESM dist/createApp.js      6.78 KB\nESM dist/extract.js        315.00 B\n"
+    },
+    "benchNative": {
+      "ok": true,
+      "outputPreview": "> tailwind-styled-v4-monorepo@2.0.0 bench:native\n> node benchmarks/native-parser-bench.mjs\n\n{\n  \"count\": 5000,\n  \"js\": {\n    \"label\": \"js\",\n    \"ms\": 64.27\n  },\n  \"native\": null,\n  \"speedup\": null\n}"
+    },
+    "cliScan": {
+      "ok": true,
+      "outputPreview": "{\n  \"root\": \"/workspace/tailwind-styled-v4.2/packages/core/src\",\n  \"totalFiles\": 15,\n  \"uniqueClassCount\": 10,\n  \"topClasses\": [\n    {\n      \"name\": \"p-4\",\n      \"count\": 3\n    },\n    {\n      \"name\": \"p-2\",\n      \"count\": 1\n    },\n    {\n      \"name\": \"bg-[var(--tw-token-primary)]\",\n      \"count\": 1\n    },\n    {\n      \"name\": \"text-[var(--tw-token-text-base)]\",\n      \"count\": 1\n    },\n    {\n      \"name\": \"bg-zinc-900\",\n      \"count\": 1\n    },\n    {\n      \"name\": \"px-4\",\n      \"count\": 1\n    },\n    {\n      \"name\": \"text-sm\",\n      \"count\": 1\n    },\n    {\n      \"name\": \"bg-[var(--color-background"
+    },
+    "cliMigrateDryRun": {
+      "ok": true,
+      "outputPreview": "{\n  \"scannedFiles\": 15,\n  \"updatedFiles\": 0,\n  \"classRenames\": 0,\n  \"importRenames\": 0,\n  \"configWrites\": 1,\n  \"dryRun\": true\n}"
+    }
+  },
+  "benchmark": {
+    "count": 5000,
+    "js": {
+      "label": "js",
+      "ms": 64.27
+    },
+    "native": null,
+    "speedup": null
+  },
+  "summary": {
+    "passed": 9,
+    "failed": 0
+  }
+}

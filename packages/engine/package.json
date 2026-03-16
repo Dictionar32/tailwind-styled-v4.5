@@ -1,0 +1,39 @@
+{
+  "name": "@tailwind-styled/engine",
+  "version": "4.2.0",
+  "description": "Unified build engine for tailwind-styled-v4",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@tailwind-styled/compiler": "*",
+    "@tailwind-styled/scanner": "*",
+    "@tailwind-styled/shared": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "tsup": "^8"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --out-dir dist --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --out-dir dist --watch",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node --test test/*.test.mjs"
+  }
+}

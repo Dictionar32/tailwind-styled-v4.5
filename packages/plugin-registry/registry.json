@@ -1,0 +1,56 @@
+{
+  "version": "4.2.0",
+  "updatedAt": "2026-03-15",
+  "official": [
+    {
+      "name": "@tailwind-styled/plugin-animation",
+      "description": "Animation presets and keyframes — enter/exit transitions, spring physics, scroll-triggered",
+      "version": "1.0.0",
+      "tags": ["animation", "motion", "transition", "keyframes"],
+      "docs": "https://github.com/your-org/tailwind-styled-v4/tree/main/packages/animate",
+      "install": "npm install @tailwind-styled/plugin-animation"
+    },
+    {
+      "name": "@tailwind-styled/plugin-typography",
+      "description": "Prose and typography utilities — headings, body, code blocks, with dark mode",
+      "version": "1.0.0",
+      "tags": ["typography", "prose", "markdown", "content"],
+      "docs": "https://github.com/your-org/tailwind-styled-v4/tree/main/docs/plugins",
+      "install": "npm install @tailwind-styled/plugin-typography"
+    },
+    {
+      "name": "@tailwind-styled/plugin-forms",
+      "description": "Form input styling helpers — reset, validation states, custom checkboxes/radios",
+      "version": "1.0.0",
+      "tags": ["forms", "inputs", "validation", "checkbox", "radio"],
+      "docs": "https://github.com/your-org/tailwind-styled-v4/tree/main/docs/plugins",
+      "install": "npm install @tailwind-styled/plugin-forms"
+    },
+    {
+      "name": "@tailwind-styled/plugin-container-queries",
+      "description": "Container query utilities — @container breakpoints for component-level responsiveness",
+      "version": "1.0.0",
+      "tags": ["container-queries", "responsive", "layout"],
+      "docs": "https://github.com/your-org/tailwind-styled-v4/tree/main/docs/plugins",
+      "install": "npm install @tailwind-styled/plugin-container-queries"
+    }
+  ],
+  "community": [
+    {
+      "name": "tailwind-styled-animate",
+      "description": "Community animation variants — bounce, pulse, wiggle, and more",
+      "version": "0.1.0",
+      "tags": ["animation", "community"],
+      "author": "community",
+      "install": "npm install tailwind-styled-animate"
+    },
+    {
+      "name": "tailwind-styled-icons",
+      "description": "SVG icon system integrated with tw() variant API",
+      "version": "0.1.0",
+      "tags": ["icons", "svg", "community"],
+      "author": "community",
+      "install": "npm install tailwind-styled-icons"
+    }
+  ]
+}
